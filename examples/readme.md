@@ -11,3 +11,5 @@
   - [ ] 搭建 RAG 对话系统
 - 学习教育
   - [ ] ChatTest
+- 科学计算与分析
+  - [x] [二聚体与 ΔG（吉布斯自由能变）的关系](./dimer_deltaG_relationship.md)
